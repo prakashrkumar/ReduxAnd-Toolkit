@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "0d9e",
+      "name": "prakash",
+      "email": "prakashr17032000@gmail.com"
+    },
+    {
+      "id": "32b5",
+      "name": "Rupam",
+      "email": "Rupam@gmail.com"
+    },
+    {
+      "id": "1cbf",
+      "name": "Rakesh Kumar",
+      "email": "Rakash@gmail.com"
+    },
+    {
+      "id": "54e0",
+      "name": "Dinesh sahu",
+      "email": "Dinesh@gmail.com"
+    },
+    {
+      "id": "4430",
+      "name": "Pooja Bhushan",
+      "email": "Bhushan@gmail.com"
+    },
+    {
+      "id": "de02",
+      "name": "Priyanka kumari",
+      "email": "priyanka@gmail"
+    },
+    {
+      "id": "daca",
+      "name": "Urmila kumari",
+      "email": "Urmila@gmail.com"
+    }
+  ]
+}
