@@ -1,0 +1,22 @@
+{
+  "name": "redux",
+  "version": "1.0.0",
+  "description": "ehufi",
+  "main": "index.js",
+  "scripts": {
+    "test": "\"push\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prakashrkumar/ReduxAnd-Toolkit.git"
+  },
+  "keywords": [
+    "key"
+  ],
+  "author": "prakash_kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/prakashrkumar/ReduxAnd-Toolkit/issues"
+  },
+  "homepage": "https://github.com/prakashrkumar/ReduxAnd-Toolkit#readme"
+}
